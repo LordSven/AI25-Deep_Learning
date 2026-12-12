@@ -4,3 +4,5 @@ local
 *.pth
 Resources/keras
 *.zip
+__pycache__/
+*.py[cod]
